@@ -1,0 +1,15 @@
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--accent:#00ffcc;--glass:rgba(20,25,40,.65);--line:rgba(255,255,255,.15)}
+body{font-family:Inter,system-ui,sans-serif;background:#050510;color:#fff;overflow:hidden}
+.video-container{position:fixed;inset:0}
+.input_video,canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scaleX(-1)}
+canvas{pointer-events:none}
+#shade{position:absolute;inset:0;background:rgba(0,0,0,.4)} /* cheaper than a CSS filter on video */
+#hud{position:fixed;top:max(12px,env(safe-area-inset-top));left:12px;z-index:10;pointer-events:none;background:var(--glass);border:1px solid var(--line);border-radius:12px;padding:10px 14px;font-size:.8rem;min-width:160px}
+.stat{display:flex;justify-content:space-between;gap:12px}.val{font-weight:bold;color:var(--accent)}
+#themes{position:fixed;bottom:max(12px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);z-index:10;display:flex;max-width:96vw;overflow-x:auto;background:var(--glass);border:1px solid var(--line);border-radius:30px;padding:6px}
+.theme-btn{background:none;border:1px solid transparent;color:#fff;padding:8px 12px;border-radius:20px}
+.theme-btn.active{background:var(--line);border-color:rgba(255,255,255,.3)}
+#startOverlay{position:fixed;inset:0;z-index:100;background:rgba(0,0,0,.9);display:flex;flex-direction:column;justify-content:center;align-items:center;gap:24px;text-align:center;padding:20px}
+.start-btn{padding:16px 40px;font-size:1.1rem;font-weight:bold;color:#fff;border:0;border-radius:30px;background:linear-gradient(45deg,#f0c,#33f)}
+.hidden{opacity:0;pointer-events:none}

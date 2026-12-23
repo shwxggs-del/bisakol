@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Doctor Strange</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="startOverlay">
+  <h1 style="font-weight:300;letter-spacing:4px">NEON AURA AR</h1>
+  <p style="color:#888">Grant camera permissions and click to start audio/visual experience</p>
+  <button class="start-btn" id="startBtn">ENTER EXPERIENCE</button>
+</div>
+<div class="video-container">
+  <video class="input_video" autoplay playsinline muted></video>
+  <div id="shade"></div>
+  <canvas id="bgCanvas"></canvas>
+  <canvas id="mainCanvas"></canvas>
+</div>
+<div id="hud" class="hidden">
+  <div class="stat">Hands Detected: <span class="val" id="ui-hands">0</span></div>
+  <div class="stat">FPS: <span class="val" id="ui-fps">0</span></div>
+  <div class="stat">Tracking FPS: <span class="val" id="ui-track">0</span></div>
+  <div class="stat">Mode: <span class="val" id="ui-mode">-</span></div>
+  <div class="stat">Gesture: <span class="val" id="ui-gesture">None</span></div>
+  <div class="stat">Spread: <span class="val" id="ui-spread">0%</span></div>
+</div>
+<div id="themes" class="hidden">
+  <button class="theme-btn active">Rainbow</button><button class="theme-btn">Cyberpunk</button><button class="theme-btn">Lava</button><button class="theme-btn">Ocean</button><button class="theme-btn">Galaxy</button>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
